@@ -1,0 +1,18 @@
+.env
+rough.py
+__pycache__
+.tiktoken_cache
+sql.db
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+venv
+.venv
+pyvenv.cfg

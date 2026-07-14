@@ -1,0 +1,17 @@
+langgraph
+langchain
+langchain_community
+langchain-openai
+openai
+dotenv
+ipykernel 
+jupyterlab 
+notebook 
+jedi
+ipython
+streamlit
+ddgs
+langchain-aws 
+pypdf
+chromadb
+langgraph-checkpoint-sqlite
